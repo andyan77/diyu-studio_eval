@@ -1,2 +1,5 @@
 .env
 .env.*
+
+# Local research material and controlled evidence
+/.local/
