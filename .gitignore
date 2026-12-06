@@ -3,3 +3,6 @@
 
 # Local research material and controlled evidence
 /.local/
+
+# Python caches
+__pycache__/
